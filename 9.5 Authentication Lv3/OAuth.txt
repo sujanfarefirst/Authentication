@@ -1,0 +1,3 @@
+OAuth
+Client ID: 15313499063-oqv89uk7ijfpnj7no6vjqjobi4na3fdn.apps.googleusercontent.com
+Client secret: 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
